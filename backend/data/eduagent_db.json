@@ -114,6 +114,14 @@
       "title": "ini materinya tentang apa ka?",
       "created_at": "2026-07-11T08:50:13.260Z",
       "updated_at": "2026-07-11T08:50:50.235Z"
+    },
+    {
+      "id": 8,
+      "user_id": 1,
+      "material_id": 3,
+      "title": "halo eva, aku mau tau penjelasan materi ini dong",
+      "created_at": "2026-07-12T08:24:59.422Z",
+      "updated_at": "2026-07-12T08:25:08.113Z"
     }
   ],
   "chat_messages": [
@@ -256,6 +264,20 @@
       "role": "assistant",
       "content": "Halo, teman belajar! Tentu saja, EVA siap bantu merangkum rumus-rumus penting dari materi yang sudah diberikan. Rumus-rumus ini sangat berguna untuk memahami dan menyelesaikan soal-soal tentang listrik statis. Yuk, kita lihat bersama!\n\nBerikut adalah beberapa rumus penting yang ada dalam materi ini:\n\n1.  **Hukum Coulomb (Gaya Interaksi Antarmuatan):**\n    *   `F = k · (q₁ · q₂) / r²`\n        *   F: gaya interaksi antar muatan (Newton)\n        *   k: konstanta Coulomb (k = 9 × 10⁹ N m²/C²)\n        *   q₁, q₂: besar muatan listrik (Coulomb)\n        *   r: jarak antar muatan (meter)\n    *   Jika muatan berada di dalam medium selain udara/ruang hampa, gaya Coulomb menjadi: `F' = F / εᵣ`\n        *   F': gaya Coulomb dalam medium\n        *   εᵣ: permitivitas relatif medium\n\n2.  **Kuat Medan Listrik (E):**\n    *   `E = F / q₀ = k · q / r²`\n        *   E: kuat medan listrik (N/C atau V/m)\n        *   F: gaya Coulomb\n        *   q₀: muatan uji\n        *   q: muatan sumber\n        *   k: konstanta Coulomb\n        *   r: jarak dari muatan sumber ke titik yang ditinjau\n\n3.  **Energi Potensial Listrik (Eₚ):**\n    *   `Eₚ = k · (q · q₀) / r`\n        *   Eₚ: energi potensial listrik (Joule)\n        *   k: konstanta Coulomb\n        *   q: muatan sumber\n        *   q₀: muatan uji\n        *   r: jarak antar muatan\n\n4.  **Potensial Listrik (V):**\n    *   `V = Eₚ / q₀ = k · q / r`\n        *   V: potensial listrik (Volt)\n        *   Eₚ: energi potensial listrik\n        *   q₀: muatan uji\n        *   k: konstanta Coulomb\n        *   q: muatan sumber\n        *   r: jarak dari muatan sumber ke titik yang ditinjau\n\n5.  **Usaha (W) untuk Memindahkan Muatan:**\n    *   `W_A→B = q · (V_B - V_A)`\n        *   W: usaha yang diperlukan (Joule)\n        *   q: muatan yang dipindahkan\n        *   V_B: potensial listrik di titik B\n        *   V_A: potensial listrik di titik A\n\n6.  **Energi (W) yang Tersimpan di Kapasitor:**\n    *   `W = ½ · q · V = ½ · C · V² = ½ · q² / C`\n        *   W: energi yang tersimpan (Joule)\n        *   q: muatan pada kapasitor\n        *   V: beda potensial kapasitor\n        *   C: kapasitansi kapasitor\n\nSemoga daftar rumus ini membantu kamu dalam belajar ya! Kalau ada pertanyaan lebih lanjut atau ingin membahas soal-soal latihan, jangan ragu untuk bertanya pada EVA! Semangat belajarnya! 💪",
       "created_at": "2026-07-11T08:50:50.235Z"
+    },
+    {
+      "id": 21,
+      "session_id": 8,
+      "role": "user",
+      "content": "halo eva, aku mau tau penjelasan materi ini dong",
+      "created_at": "2026-07-12T08:24:59.443Z"
+    },
+    {
+      "id": 22,
+      "session_id": 8,
+      "role": "assistant",
+      "content": "Halo, teman belajar! Tentu saja, EVA akan bantu jelaskan materi ini dengan senang hati. 😊\n\nDari modul yang kamu berikan, kita akan belajar tentang **Listrik Statis** atau yang sering disebut juga **Elektrostatika**. Yuk, kita bahas satu per satu!\n\n### 1. Listrik Statis (Elektrostatika)\nListrik statis adalah cabang ilmu fisika yang mempelajari fenomena kelistrikan pada muatan-muatan listrik yang diam atau tidak bergerak secara terus-menerus. Jadi, di sini kita berbicara tentang muatan positif (proton) dan muatan negatif (elektron) yang tidak mengalir, melainkan berada dalam kondisi statis.\n\n### 2. Hukum Coulomb\nKonsep penting dalam listrik statis adalah Hukum Coulomb. Hukum ini menjelaskan tentang **gaya interaksi** antara dua atau lebih benda yang bermuatan listrik.\n*   **Intinya**: Ada gaya tarik-menarik (jika muatannya beda jenis, misalnya positif dan negatif) atau tolak-menolak (jika muatannya sejenis, misalnya positif dengan positif atau negatif dengan negatif).\n*   **Besar Gayanya**:\n    *   **Sebanding** dengan perkalian besar kedua muatan listriknya. Artinya, makin besar muatannya, makin besar gaya interaksinya.\n    *   **Berbanding terbalik** dengan kuadrat jarak pisah antara kedua muatan tersebut. Artinya, makin jauh jaraknya, gaya interaksinya akan makin kecil, dan pengurangannya itu sangat signifikan karena ada faktor kuadrat jarak!\n*   **Rumus Matematisnya**:\n    F = k · (q₁ · q₂) / r²\n    Di mana:\n    *   **F** adalah Gaya Coulomb (dalam Newton, N).\n    *   **k** adalah Konstanta elektrostatika (nilainya 9 × 10⁹ N·m²/C² di ruang hampa/udara).\n    *   **q₁ dan q₂** adalah besar muatan listrik (dalam Coulomb, C).\n    *   **r** adalah jarak antara dua muatan (dalam meter, m).\n*   **Gaya dalam Medium Lain**: Jika muatan berada dalam medium selain udara atau ruang hampa (misalnya air), gaya Coulombnya akan berkurang. Ini karena medium tersebut memiliki permitivitas relatif (εᵣ). Rumusnya menjadi:\n    F_medium = F_udara / εᵣ\n\n### 3. Kuat Medan Listrik\nMedan listrik adalah ruang di sekitar benda bermuatan listrik. Jika ada benda bermuatan lain masuk ke area ini, benda itu akan merasakan gaya listrik.\n*   **Definisi**: Kuat medan listrik (E) adalah besar gaya Coulomb per satuan muatan uji.\n*   **Rumus Matematisnya**:\n    E = F / q₀ = k · q / r²\n    Di mana:\n    *   **E** adalah Kuat Medan Listrik (dalam Newton/Coulomb, N/C).\n    *   **F** adalah Gaya Coulomb yang dialami muatan uji (dalam Newton, N).\n    *   **q₀** adalah muatan uji (dalam Coulomb, C).\n    *   **k** adalah Konstanta elektrostatika.\n    *   **q** adalah muatan sumber yang menimbulkan medan listrik (dalam Coulomb, C).\n    *   **r** adalah jarak dari muatan sumber ke titik di mana medan listrik diukur (dalam meter, m).\n\nItu dia penjelasan inti dari materi Listrik Statis, Hukum Coulomb, dan Kuat Medan Listrik. Semoga penjelasannya mudah kamu pahami ya!\n\nKalau ada bagian yang masih kurang jelas atau ingin ditanyakan lebih lanjut, jangan ragu untuk bertanya lagi kepada EVA! Semangat belajarnya! 💪",
+      "created_at": "2026-07-12T08:25:08.113Z"
     }
   ],
   "generated_flashcards": [
@@ -338,6 +360,86 @@
       "front": "Apa isi Hukum I Kirchhoff (Hukum Arus)?",
       "back": "Jumlah kuat arus yang masuk ke suatu titik percabangan sama dengan jumlah arus yang keluar.",
       "created_at": "2026-07-11T08:59:05.073Z"
+    },
+    {
+      "id": 11,
+      "user_id": 1,
+      "material_id": 4,
+      "front": "Apa yang menyebabkan muatan listrik bergerak dalam medan listrik?",
+      "back": "Medan listrik menyebabkan muatan mengalami gaya dan bergerak.",
+      "created_at": "2026-07-12T08:26:52.223Z"
+    },
+    {
+      "id": 12,
+      "user_id": 1,
+      "material_id": 4,
+      "front": "Apa yang dapat menghasilkan medan listrik untuk menggerakkan muatan?",
+      "back": "Beda potensial listrik, contohnya pada baterai.",
+      "created_at": "2026-07-12T08:26:52.223Z"
+    },
+    {
+      "id": 13,
+      "user_id": 1,
+      "material_id": 4,
+      "front": "Apa yang dimaksud dengan Arus Listrik?",
+      "back": "Aliran muatan listrik yang melewati penampang kawat.",
+      "created_at": "2026-07-12T08:26:52.223Z"
+    },
+    {
+      "id": 14,
+      "user_id": 1,
+      "material_id": 4,
+      "front": "Muatan listrik apa yang sebenarnya bergerak dalam kawat konduktor?",
+      "back": "Elektron.",
+      "created_at": "2026-07-12T08:26:52.223Z"
+    },
+    {
+      "id": 15,
+      "user_id": 1,
+      "material_id": 4,
+      "front": "Bagaimana arah arus listrik konvensional dibandingkan dengan arah aliran elektron?",
+      "back": "Arah arus listrik konvensional berlawanan dengan arah aliran elektron.",
+      "created_at": "2026-07-12T08:26:52.223Z"
+    },
+    {
+      "id": 16,
+      "user_id": 1,
+      "material_id": 4,
+      "front": "Dari kutub mana elektron mengalir dalam rangkaian tertutup yang terhubung dengan baterai?",
+      "back": "Dari kutub negatif (-) ke kutub positif (+).",
+      "created_at": "2026-07-12T08:26:52.223Z"
+    },
+    {
+      "id": 17,
+      "user_id": 1,
+      "material_id": 4,
+      "front": "Dari kutub mana arus listrik konvensional mengalir dalam rangkaian tertutup?",
+      "back": "Dari kutub positif (+) ke kutub negatif (-).",
+      "created_at": "2026-07-12T08:26:52.223Z"
+    },
+    {
+      "id": 18,
+      "user_id": 1,
+      "material_id": 4,
+      "front": "Bagaimana rumus definisi arus listrik (I)?",
+      "back": "I = Q / t (Jumlah muatan per satuan waktu).",
+      "created_at": "2026-07-12T08:26:52.223Z"
+    },
+    {
+      "id": 19,
+      "user_id": 1,
+      "material_id": 4,
+      "front": "Apa satuan standar internasional (SI) untuk arus listrik?",
+      "back": "Ampere (A), yang sama dengan Coulomb per sekon (C/s).",
+      "created_at": "2026-07-12T08:26:52.223Z"
+    },
+    {
+      "id": 20,
+      "user_id": 1,
+      "material_id": 4,
+      "front": "Bagaimana rumus arus listrik jika muatan dinyatakan sebagai kelipatan muatan elementer?",
+      "back": "I = (n * e) / t, di mana n adalah jumlah muatan dan e adalah muatan elementer.",
+      "created_at": "2026-07-12T08:26:52.223Z"
     }
   ],
   "generated_quizzes": [
@@ -435,46 +537,46 @@
       "id": 16,
       "user_id": 1,
       "material_id": 4,
-      "question": "Berdasarkan materi, apa yang menjadi penyebab utama terjadinya aliran arus listrik pada kawat konduktor yang dihubungkan dengan baterai?",
-      "options": "[\"A. Kehadiran muatan dalam medan magnet di sekitar kawat.\",\"B. Adanya gaya tarik antaratom dalam kawat.\",\"C. Beda potensial listrik pada ujung-ujung baterai.\",\"D. Suhu tinggi pada kawat konduktor yang menyebabkan elektron bergerak acak.\"]",
-      "correct_answer": "C",
-      "created_at": "2026-07-12T03:53:52.139Z"
+      "question": "Apa penyebab utama elektron bebas dalam kawat konduktor bergerak secara terarah dan membentuk aliran muatan yang disebut arus listrik?",
+      "options": "[\"A. Keberadaan medan magnet di sekitar kawat.\",\"B. Adanya beda potensial listrik pada ujung-ujung kawat.\",\"C. Suhu kawat yang sangat tinggi sehingga elektron bergetar.\",\"D. Gaya gravitasi yang menarik elektron dalam kawat.\"]",
+      "correct_answer": "B",
+      "created_at": "2026-07-12T08:26:14.387Z"
     },
     {
       "id": 17,
       "user_id": 1,
       "material_id": 4,
-      "question": "Dalam rangkaian tertutup yang dihubungkan dengan baterai, bagaimana hubungan antara arah aliran elektron bebas dengan arah arus listrik konvensional?",
-      "options": "[\"A. Keduanya mengalir dari kutub positif ke negatif baterai.\",\"B. Keduanya mengalir dari kutub negatif ke kutub positif baterai.\",\"C. Aliran elektron berlawanan arah dengan arah arus listrik konvensional.\",\"D. Arah aliran elektron tidak memiliki hubungan dengan arah arus listrik konvensional.\"]",
+      "question": "Pernyataan mana yang paling tepat menjelaskan perbedaan arah antara aliran elektron dengan arah arus listrik konvensional dalam suatu rangkaian tertutup?",
+      "options": "[\"A. Keduanya mengalir searah, yaitu dari kutub positif ke kutub negatif baterai.\",\"B. Keduanya mengalir berlawanan arah, dengan elektron dari positif ke negatif dan arus konvensional dari negatif ke positif.\",\"C. Elektron mengalir dari kutub negatif ke kutub positif, sedangkan arus listrik konvensional mengalir dari kutub positif ke kutub negatif.\",\"D. Arah aliran elektron tidak ada hubungannya dengan arah arus listrik konvensional.\"]",
       "correct_answer": "C",
-      "created_at": "2026-07-12T03:53:52.139Z"
+      "created_at": "2026-07-12T08:26:14.387Z"
     },
     {
       "id": 18,
       "user_id": 1,
       "material_id": 4,
-      "question": "Sebuah kawat konduktor dikatakan dialiri arus listrik (I). Berdasarkan definisi yang diberikan, kondisi apakah yang paling tepat menggambarkan fenomena ini?",
-      "options": "[\"A. Elektron-elektron diam pada posisinya tetapi memiliki medan listrik di sekitarnya.\",\"B. Elektron-elektron bergerak secara acak dalam kawat tanpa arah yang jelas.\",\"C. Sejumlah muatan (elektron bebas) bergerak secara teratur melewati penampang kawat yang tegak lurus terhadap arah geraknya setiap satuan waktu.\",\"D. Adanya gaya gravitasi yang menarik muatan-muatan menuju salah satu ujung kawat.\"]",
-      "correct_answer": "C",
-      "created_at": "2026-07-12T03:53:52.139Z"
+      "question": "Jika diketahui 45 Coulomb muatan listrik melewati suatu penampang kawat dalam waktu 15 detik, berapakah besar arus listrik yang mengalir pada kawat tersebut?",
+      "options": "[\"A. 0.33 Ampere\",\"B. 3 Ampere\",\"C. 30 Ampere\",\"D. 675 Ampere\"]",
+      "correct_answer": "B",
+      "created_at": "2026-07-12T08:26:14.387Z"
     },
     {
       "id": 19,
       "user_id": 1,
       "material_id": 4,
-      "question": "Jika dalam sebuah kawat konduktor, 30 Coulomb muatan melewati penampang kawat dalam waktu 10 detik, berapakah besar arus listrik yang mengalir dan apa satuan yang tepat untuk besaran tersebut?",
-      "options": "[\"A. 3 Volt, karena V = Q/t.\",\"B. 3 Ampere, karena I = Q/t.\",\"C. 300 Joule, karena energi = Q*t.\",\"D. 0.33 Ohm, karena R = t/Q.\"]",
-      "correct_answer": "B",
-      "created_at": "2026-07-12T03:53:52.139Z"
+      "question": "Berdasarkan definisi arus listrik sebagai jumlah muatan per satuan waktu, satuan standar internasional Ampere (A) ekuivalen dengan satuan apa?",
+      "options": "[\"A. Joule per sekon\",\"B. Coulomb per volt\",\"C. Coulomb per sekon\",\"D. Volt per meter\"]",
+      "correct_answer": "C",
+      "created_at": "2026-07-12T08:26:14.387Z"
     },
     {
       "id": 20,
       "user_id": 1,
       "material_id": 4,
-      "question": "Pernyataan dalam materi bahwa 'tidak semua elektron yang bergerak menghasilkan arus listrik' menyiratkan makna penting mengenai syarat terjadinya arus listrik. Apa implikasi dari pernyataan tersebut?",
-      "options": "[\"A. Arus listrik hanya dihasilkan oleh pergerakan elektron pada bahan isolator.\",\"B. Hanya elektron yang memiliki arah pergerakan bersih dan melewati penampang tertentu secara teratur yang dihitung sebagai arus listrik.\",\"C. Arus listrik hanya muncul jika elektron bergerak sangat lambat dalam konduktor.\",\"D. Pergerakan elektron harus terjadi secara spontan tanpa adanya beda potensial.\"]",
+      "question": "Mengapa penting untuk memahami bahwa 'tidak semua elektron yang bergerak menghasilkan arus listrik' seperti yang disebutkan dalam materi?",
+      "options": "[\"A. Karena arus listrik hanya terbentuk jika elektron bergerak secara acak dan tidak teratur di dalam konduktor.\",\"B. Karena arus listrik memerlukan pergerakan elektron yang terarah dan berkelanjutan melewati penampang kawat, yang dipicu oleh beda potensial.\",\"C. Karena hanya elektron yang terikat kuat pada inti atom yang dapat berkontribusi pada arus listrik.\",\"D. Karena sebenarnya arus listrik dihasilkan oleh pergerakan proton, bukan elektron.\"]",
       "correct_answer": "B",
-      "created_at": "2026-07-12T03:53:52.139Z"
+      "created_at": "2026-07-12T08:26:14.387Z"
     }
   ],
   "generated_summaries": [
@@ -766,6 +868,70 @@
       "material_id": 4,
       "activity_date": "2026-07-12",
       "created_at": "2026-07-12T03:53:52.193Z"
+    },
+    {
+      "id": 36,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 3,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T08:25:08.116Z"
+    },
+    {
+      "id": 37,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 3,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T08:25:08.354Z"
+    },
+    {
+      "id": 38,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 4,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T08:25:38.228Z"
+    },
+    {
+      "id": 39,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 4,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T08:25:38.473Z"
+    },
+    {
+      "id": 40,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 4,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T08:26:14.391Z"
+    },
+    {
+      "id": 41,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 4,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T08:26:14.485Z"
+    },
+    {
+      "id": 42,
+      "user_id": 1,
+      "activity_type": "flashcard",
+      "material_id": 4,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T08:26:52.227Z"
+    },
+    {
+      "id": 43,
+      "user_id": 1,
+      "activity_type": "flashcard",
+      "material_id": 4,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T08:26:52.251Z"
     }
   ]
 }
