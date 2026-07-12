@@ -1,0 +1,771 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "nita",
+      "email": "nita1@gmail.com",
+      "password": "f5d6ecfaed18b4943ecfd0e34baaea64:c639b5c6f3707430a93d309aaea9354e79a78911f3da21ffe0c148d29a39efcb4ac7ea9d54929a5a33fcb6162d1c84280e212fa288a7cd5dd0400de8fa717297",
+      "created_at": "2026-07-09T12:33:49.501Z"
+    }
+  ],
+  "materials": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "filename": "1783604186903_Materi_Fisika_Kelas_12.pdf",
+      "original_name": "Materi_Fisika_Kelas_12.pdf",
+      "file_type": "pdf",
+      "chunk_count": 10,
+      "uploaded_at": "2026-07-09T13:36:26.926Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "filename": "1783604244169_Materi_Fisika_Kelas_12.pdf",
+      "original_name": "Materi_Fisika_Kelas_12.pdf",
+      "file_type": "pdf",
+      "chunk_count": 10,
+      "uploaded_at": "2026-07-09T13:37:24.174Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "filename": "1783604376657_Materi_Fisika_Kelas_12.pdf",
+      "original_name": "Materi_Fisika_Kelas_12.pdf",
+      "file_type": "pdf",
+      "chunk_count": 10,
+      "uploaded_at": "2026-07-09T13:39:36.665Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "filename": "1783760486683_Foto_OCR_1783760486635.jpg",
+      "original_name": "Foto_OCR_1783760486635.jpg",
+      "file_type": "image",
+      "chunk_count": 3,
+      "uploaded_at": "2026-07-11T09:01:26.695Z"
+    }
+  ],
+  "chat_sessions": [
+    {
+      "id": 1,
+      "user_id": {
+        "userId": 1,
+        "materialId": 3,
+        "title": "coba jelaskan padaku tentang materi tersebut"
+      },
+      "created_at": "2026-07-09T13:40:18.587Z",
+      "updated_at": "2026-07-09T13:40:18.589Z"
+    },
+    {
+      "id": 2,
+      "user_id": {
+        "userId": 1,
+        "materialId": 3,
+        "title": "coba jelaskan"
+      },
+      "created_at": "2026-07-09T13:40:50.842Z",
+      "updated_at": "2026-07-09T13:40:50.845Z"
+    },
+    {
+      "id": 3,
+      "user_id": {
+        "userId": 1,
+        "materialId": 3,
+        "title": "coba jelaskan materi tersebut"
+      },
+      "created_at": "2026-07-09T13:42:42.424Z",
+      "updated_at": "2026-07-09T13:42:42.428Z"
+    },
+    {
+      "id": 4,
+      "user_id": {
+        "userId": 1,
+        "materialId": 3,
+        "title": "coba kamu jelaskan materi yang ada di dalam pdf it"
+      },
+      "created_at": "2026-07-09T13:47:05.158Z",
+      "updated_at": "2026-07-09T13:47:34.533Z"
+    },
+    {
+      "id": 5,
+      "user_id": {
+        "userId": 1,
+        "materialId": 3,
+        "title": "jelaskan materi tersebut"
+      },
+      "created_at": "2026-07-09T13:51:09.729Z",
+      "updated_at": "2026-07-09T13:51:09.730Z"
+    },
+    {
+      "id": 6,
+      "user_id": {
+        "userId": 1,
+        "materialId": 2,
+        "title": "jelaskan materi"
+      },
+      "created_at": "2026-07-09T13:51:34.691Z",
+      "updated_at": "2026-07-09T14:03:17.544Z"
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "material_id": 3,
+      "title": "ini materinya tentang apa ka?",
+      "created_at": "2026-07-11T08:50:13.260Z",
+      "updated_at": "2026-07-11T08:50:50.235Z"
+    }
+  ],
+  "chat_messages": [
+    {
+      "id": 1,
+      "session_id": 1,
+      "role": "user",
+      "content": "coba jelaskan padaku tentang materi tersebut",
+      "created_at": "2026-07-09T13:40:18.589Z"
+    },
+    {
+      "id": 2,
+      "session_id": 2,
+      "role": "user",
+      "content": "coba jelaskan",
+      "created_at": "2026-07-09T13:40:50.845Z"
+    },
+    {
+      "id": 3,
+      "session_id": 3,
+      "role": "user",
+      "content": "coba jelaskan materi tersebut",
+      "created_at": "2026-07-09T13:42:42.428Z"
+    },
+    {
+      "id": 4,
+      "session_id": 4,
+      "role": "user",
+      "content": "coba kamu jelaskan materi yang ada di dalam pdf itu",
+      "created_at": "2026-07-09T13:47:05.161Z"
+    },
+    {
+      "id": 5,
+      "session_id": 4,
+      "role": "assistant",
+      "content": "Baik, saya akan menjelaskan materi yang ada di dalam modul pembelajaran fisika yang Anda berikan.\n\nMateri yang tersedia mencakup beberapa konsep dasar dalam Listrik Statis (Elektrostatika), yaitu:\n\n1.  **Listrik Statis (Elektrostatika)**\n    *   Ini adalah cabang ilmu fisika yang mempelajari fenomena kelistrikan pada muatan-muatan listrik yang berada dalam keadaan diam atau tidak mengalir secara kontinu.\n    *   Fenomena ini didasarkan pada keberadaan muatan listrik, yaitu muatan positif (proton) dan muatan negatif (elektron).\n\n2.  **Hukum Coulomb**\n    *   Hukum ini menjelaskan tentang gaya interaksi antara dua atau lebih benda yang bermuatan listrik.\n    *   Ditemukan oleh Charles Augustin de Coulomb.\n    *   Hukum Coulomb menyatakan bahwa gaya tarik-menarik atau tolak-menolak antara dua muatan listrik:\n        *   Sebanding dengan perkalian besar kedua muatan.\n        *   Berbanding terbalik dengan kuadrat jarak pisah antara kedua muatan tersebut.\n    *   **Rumus matematisnya adalah:**\n        `F = k · (q₁ · q₂) / r²`\n        Di mana:\n        *   `F` adalah gaya Coulomb (gaya tarik-menarik atau tolak-menolak).\n        *   `k` adalah konstanta Coulomb.\n        *   `q₁` dan `q₂` adalah besar muatan listrik.\n        *   `r` adalah jarak pisah antara kedua muatan.\n    *   Materi juga menyebutkan bahwa jika muatan berada dalam medium selain udara atau ruang hampa, gaya Coulomb akan berubah, namun detail rumusnya tidak ditampilkan lengkap.\n\n3.  **Medan Listrik**\n    *   Arah medan listrik disepakati sebagai berikut:\n        *   Keluar menjauhi muatan sumber positif (+).\n        *   Masuk menuju muatan sumber negatif (-).\n    *   Medan listrik merupakan besaran vektor. Ini berarti jika ada beberapa medan listrik di satu titik, besar total medannya (resultan) diperoleh melalui penjumlahan vektor, bisa menggunakan aturan kosinus.\n\n4.  **Potensial Listrik dan Energi Potensial Listrik**\n    *   **Energi Potensial Listrik (Ep)**:\n        *   Didefinisikan sebagai usaha yang diperlukan untuk memindahkan suatu muatan uji dari titik tak terhingga ke posisi tertentu di sekitar muatan sumber.\n        *   Merupakan besaran skalar, sehingga tanda positif atau negatif muatan wajib dimasukkan ke dalam perhitungan rumus.\n        *   **Rumus matematisnya adalah:**\n            `E_p = k · (q · q₀) / r`\n            Di mana:\n            *   `E_p` adalah Energi Potensial Listrik.\n            *   `k` adalah konstanta Coulomb.\n            *   `q` adalah muatan sumber.\n            *   `q₀` adalah muatan uji.\n            *   `r` adalah jarak antara muatan sumber dan muatan uji.\n    *   **Potensial Listrik (V)**:\n        *   Didefinisikan sebagai energi potensial listrik per satuan muatan uji.\n        *   **Rumus matematisnya adalah:**\n            `V = E_p / q₀ = k · q / r`\n            Di mana:\n            *   `V` adalah Potensial Listrik.\n            *   `E_p` adalah Energi Potensial Listrik.\n            *   `q₀` adalah muatan uji.\n            *   `k` adalah konstanta Coulomb.\n            *   `q` adalah muatan sumber.\n            *   `r` adalah jarak.\n\n5.  **Usaha (W)**\n    *   Materi menyatakan ada hubungan antara usaha (W) untuk memindahkan muatan `q` dari titik A ke titik B dengan beda potensial, namun formula spesifik untuk `W_A→B` terpotong.\n    *   Namun, materi juga memberikan formulasi untuk **Energi (W) yang tersimpan di dalam medan listrik kapasitor bermuatan**:\n        `W = ½ · q · V = ½ · C · V² = ½ · q² / C`\n        Di mana:\n        *   `W` adalah energi yang tersimpan.\n        *   `q` adalah muatan pada kapasitor.\n        *   `V` adalah beda potensial pada kapasitor.\n        *   `C` adalah kapasitas kapasitor.\n    *   Ada juga rumus terkait kapasitansi `C'` dalam medium dielektrik: `C' = ε_r · C = ε_r · ε₀ · A / d`, meskipun penjelasan detail mengenai kapasitor tidak disertakan secara lengkap.\n\nSecara ringkas, modul ini memperkenalkan konsep dasar listrik statis, gaya interaksi antar muatan (Hukum Coulomb), arah dan sifat medan listrik, serta definisi dan perhitungan energi potensial dan potensial listrik. Beberapa rumus terkait kapasitor dan energi yang tersimpan di dalamnya juga disajikan.",
+      "created_at": "2026-07-09T13:47:18.456Z"
+    },
+    {
+      "id": 6,
+      "session_id": 4,
+      "role": "user",
+      "content": "siapakah edmund",
+      "created_at": "2026-07-09T13:47:31.939Z"
+    },
+    {
+      "id": 7,
+      "session_id": 4,
+      "role": "assistant",
+      "content": "Maaf, pertanyaan ini di luar cakupan materi yang tersedia. Silakan ajukan pertanyaan yang berkaitan dengan materi yang telah diunggah.",
+      "created_at": "2026-07-09T13:47:34.533Z"
+    },
+    {
+      "id": 8,
+      "session_id": 5,
+      "role": "user",
+      "content": "jelaskan materi tersebut",
+      "created_at": "2026-07-09T13:51:09.730Z"
+    },
+    {
+      "id": 9,
+      "session_id": 6,
+      "role": "user",
+      "content": "jelaskan materi",
+      "created_at": "2026-07-09T13:51:34.694Z"
+    },
+    {
+      "id": 10,
+      "session_id": 6,
+      "role": "assistant",
+      "content": "Tentu, saya akan jelaskan materi yang telah Anda unggah:\n\nMateri ini membahas tentang **Listrik Statis (Elektrostatika)**, yaitu cabang ilmu fisika yang mempelajari fenomena kelistrikan pada muatan-muatan listrik yang diam atau tidak mengalir secara kontinu. Fenomena ini didasarkan pada keberadaan muatan listrik, yaitu muatan positif (proton) dan muatan negatif (elektron).\n\nBerikut adalah konsep-konsep utama yang dijelaskan dalam materi ini:\n\n1.  **Hukum Coulomb**\n    *   **Konsep**: Hukum Coulomb menjelaskan tentang gaya interaksi (tarik-menarik atau tolak-menolak) antara dua atau lebih benda yang bermuatan listrik. Gaya ini sebanding dengan perkalian besar kedua muatan dan berbanding terbalik dengan kuadrat jarak pisah antara kedua muatan tersebut.\n    *   **Rumus**: F = k · (q₁ · q₂) / r²\n        *   F = Gaya Coulomb (N)\n        *   k = Konstanta elektrostatika (9 × 10⁹ N·m²/C² di ruang hampa)\n        *   q₁, q₂ = Besar muatan listrik (C)\n        *   r = Jarak antara dua muatan (m)\n    *   **Efek Medium**: Jika muatan berada di dalam medium selain udara atau ruang hampa, gaya Coulombnya akan berkurang karena medium memiliki permitivitas relatif (εᵣ). Rumusnya menjadi F_medium = F_udara / εᵣ.\n\n2.  **Kuat Medan Listrik**\n    *   **Konsep**: Medan listrik adalah ruang di sekitar benda bermuatan listrik di mana benda bermuatan lainnya masih mengalami gaya listrik. Kuat medan listrik (E) diartikan sebagai besar gaya Coulomb per satuan muatan uji.\n    *   **Rumus**: E = F / q₀ = k · q / r²\n    *   **Arah**: Arah medan listrik disepakati keluar menjauhi muatan sumber positif (+) dan masuk menuju muatan sumber negatif (-).\n    *   **Besaran Vektor**: Karena medan listrik merupakan besaran vektor, jika terdapat beberapa medan listrik di satu titik, besar total medan diperoleh melalui penjumlahan vektor (resultan vektor menggunakan aturan kosinus).\n\n3.  **Potensial Listrik dan Energi Potensial Listrik**\n    *   **Energi Potensial Listrik (Eₚ)**:\n        *   **Definisi**: Usaha yang diperlukan untuk memindahkan suatu muatan uji dari titik tak terhingga ke posisi tertentu di sekitar muatan sumber.\n        *   **Sifat**: Merupakan besaran skalar, sehingga tanda positif atau negatif muatan wajib dimasukkan ke dalam perhitungan rumus.\n        *   **Rumus**: Eₚ = k · (q · q₀) / r\n    *   **Potensial Listrik (V)**:\n        *   **Definisi**: Energi potensial listrik per satuan muatan uji.\n        *   **Rumus**: V = Eₚ / q₀ = k · q / r\n    *   **Hubungan dengan Usaha**: Hubungan antara usaha (W) untuk memindahkan muatan q dari titik A ke titik B dengan beda potensial adalah W_A→B = q (V_B - V_A) atau W_A→B = q ΔV.\n\nMateri ini juga dilengkapi dengan contoh soal latihan untuk mengaplikasikan konsep dan rumus yang telah dijelaskan.",
+      "created_at": "2026-07-09T13:51:44.201Z"
+    },
+    {
+      "id": 11,
+      "session_id": 6,
+      "role": "user",
+      "content": "edmun situmorang itu siapa?",
+      "created_at": "2026-07-09T13:58:08.674Z"
+    },
+    {
+      "id": 12,
+      "session_id": 6,
+      "role": "assistant",
+      "content": "Maaf, pertanyaan ini di luar cakupan materi yang tersedia. Silakan ajukan pertanyaan yang berkaitan dengan materi yang telah diunggah.",
+      "created_at": "2026-07-09T13:58:11.210Z"
+    },
+    {
+      "id": 13,
+      "session_id": 6,
+      "role": "user",
+      "content": "cakrawala university dimana?",
+      "created_at": "2026-07-09T14:02:33.031Z"
+    },
+    {
+      "id": 14,
+      "session_id": 6,
+      "role": "assistant",
+      "content": "Maaf, pertanyaan ini di luar cakupan materi yang tersedia. Silakan ajukan pertanyaan yang berkaitan dengan materi yang telah diunggah.",
+      "created_at": "2026-07-09T14:02:35.065Z"
+    },
+    {
+      "id": 15,
+      "session_id": 6,
+      "role": "user",
+      "content": "Dua buah muatan listrik diletakkan di udara. Muatan sumber  q = + 5   μ C q=+5 μC dan muatan uji  q 0 = − 2   μ C q  0 ​  =−2 μC terpisah pada jarak  3  cm 3 cm. Jika konstanta Coulomb  k = 9 × 10 9  N ⋅ m 2 / C 2 k=9×10  9   N⋅m  2  /C  2  , berapakah energi potensial listrik kedua muatan tersebut?",
+      "created_at": "2026-07-09T14:03:11.198Z"
+    },
+    {
+      "id": 16,
+      "session_id": 6,
+      "role": "assistant",
+      "content": "Berdasarkan materi yang diberikan, untuk menghitung energi potensial listrik (E_p), kita dapat menggunakan rumus:\n\nE_p = k · (q · q₀) / r\n\nDi mana:\n*   **k** adalah konstanta Coulomb\n*   **q** adalah muatan sumber\n*   **q₀** adalah muatan uji\n*   **r** adalah jarak antar muatan\n\nLangkah-langkah penyelesaian:\n\n1.  **Identifikasi nilai-nilai yang diketahui:**\n    *   Muatan sumber, q = +5 μC = +5 × 10⁻⁶ C\n    *   Muatan uji, q₀ = -2 μC = -2 × 10⁻⁶ C\n    *   Jarak antar muatan, r = 3 cm = 3 × 10⁻² m\n    *   Konstanta Coulomb, k = 9 × 10⁹ N⋅m²/C²\n\n2.  **Substitusikan nilai-nilai ke dalam rumus:**\n    E_p = (9 × 10⁹ N⋅m²/C²) · ((+5 × 10⁻⁶ C) · (-2 × 10⁻⁶ C)) / (3 × 10⁻² m)\n\n3.  **Lakukan perhitungan:**\n    *   Hitung perkalian muatan:\n        (+5 × 10⁻⁶) · (-2 × 10⁻⁶) = -10 × 10⁻¹² C²\n    *   Substitusikan kembali ke rumus:\n        E_p = (9 × 10⁹) · (-10 × 10⁻¹²) / (3 × 10⁻²)\n    *   E_p = (-90 × 10⁻³) / (3 × 10⁻²)\n    *   E_p = (-30 × 10⁻³⁺²)\n    *   E_p = -30 × 10⁻¹\n    *   E_p = -3 Joule\n\nJadi, besar energi potensial listrik kedua muatan tersebut adalah **-3 Joule**. Tanda negatif menunjukkan bahwa gaya tarik-menarik terjadi antara muatan positif dan negatif tersebut.",
+      "created_at": "2026-07-09T14:03:17.544Z"
+    },
+    {
+      "id": 17,
+      "session_id": 7,
+      "role": "user",
+      "content": "ini materinya tentang apa ka?",
+      "created_at": "2026-07-11T08:50:13.263Z"
+    },
+    {
+      "id": 18,
+      "session_id": 7,
+      "role": "assistant",
+      "content": "Halo, teman belajar! 👋 Berdasarkan modul yang diberikan, materi ini membahas tentang **Listrik Statis (Elektrostatika)**. Ini adalah bagian dari pelajaran Fisika untuk Kelas XII SMA/MA.\n\nSecara spesifik, materi ini menjelaskan tentang:\n*   Fenomena kelistrikan pada muatan yang diam.\n*   **Hukum Coulomb** yang menjelaskan gaya interaksi antar muatan listrik.\n*   Konsep **Medan Listrik** dan arahnya.\n*   **Potensial Listrik dan Energi Potensial Listrik**, serta hubungannya dengan usaha yang diperlukan untuk memindahkan muatan.\n\nSemangat belajarnya, ya! Jika ada pertanyaan lain tentang materi ini, jangan ragu untuk bertanya pada EVA. 😊",
+      "created_at": "2026-07-11T08:50:17.061Z"
+    },
+    {
+      "id": 19,
+      "session_id": 7,
+      "role": "user",
+      "content": "rumusnya apa aja ka?",
+      "created_at": "2026-07-11T08:50:43.639Z"
+    },
+    {
+      "id": 20,
+      "session_id": 7,
+      "role": "assistant",
+      "content": "Halo, teman belajar! Tentu saja, EVA siap bantu merangkum rumus-rumus penting dari materi yang sudah diberikan. Rumus-rumus ini sangat berguna untuk memahami dan menyelesaikan soal-soal tentang listrik statis. Yuk, kita lihat bersama!\n\nBerikut adalah beberapa rumus penting yang ada dalam materi ini:\n\n1.  **Hukum Coulomb (Gaya Interaksi Antarmuatan):**\n    *   `F = k · (q₁ · q₂) / r²`\n        *   F: gaya interaksi antar muatan (Newton)\n        *   k: konstanta Coulomb (k = 9 × 10⁹ N m²/C²)\n        *   q₁, q₂: besar muatan listrik (Coulomb)\n        *   r: jarak antar muatan (meter)\n    *   Jika muatan berada di dalam medium selain udara/ruang hampa, gaya Coulomb menjadi: `F' = F / εᵣ`\n        *   F': gaya Coulomb dalam medium\n        *   εᵣ: permitivitas relatif medium\n\n2.  **Kuat Medan Listrik (E):**\n    *   `E = F / q₀ = k · q / r²`\n        *   E: kuat medan listrik (N/C atau V/m)\n        *   F: gaya Coulomb\n        *   q₀: muatan uji\n        *   q: muatan sumber\n        *   k: konstanta Coulomb\n        *   r: jarak dari muatan sumber ke titik yang ditinjau\n\n3.  **Energi Potensial Listrik (Eₚ):**\n    *   `Eₚ = k · (q · q₀) / r`\n        *   Eₚ: energi potensial listrik (Joule)\n        *   k: konstanta Coulomb\n        *   q: muatan sumber\n        *   q₀: muatan uji\n        *   r: jarak antar muatan\n\n4.  **Potensial Listrik (V):**\n    *   `V = Eₚ / q₀ = k · q / r`\n        *   V: potensial listrik (Volt)\n        *   Eₚ: energi potensial listrik\n        *   q₀: muatan uji\n        *   k: konstanta Coulomb\n        *   q: muatan sumber\n        *   r: jarak dari muatan sumber ke titik yang ditinjau\n\n5.  **Usaha (W) untuk Memindahkan Muatan:**\n    *   `W_A→B = q · (V_B - V_A)`\n        *   W: usaha yang diperlukan (Joule)\n        *   q: muatan yang dipindahkan\n        *   V_B: potensial listrik di titik B\n        *   V_A: potensial listrik di titik A\n\n6.  **Energi (W) yang Tersimpan di Kapasitor:**\n    *   `W = ½ · q · V = ½ · C · V² = ½ · q² / C`\n        *   W: energi yang tersimpan (Joule)\n        *   q: muatan pada kapasitor\n        *   V: beda potensial kapasitor\n        *   C: kapasitansi kapasitor\n\nSemoga daftar rumus ini membantu kamu dalam belajar ya! Kalau ada pertanyaan lebih lanjut atau ingin membahas soal-soal latihan, jangan ragu untuk bertanya pada EVA! Semangat belajarnya! 💪",
+      "created_at": "2026-07-11T08:50:50.235Z"
+    }
+  ],
+  "generated_flashcards": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "material_id": 3,
+      "front": "Apa yang dipelajari dalam Listrik Statis?",
+      "back": "Fenomena kelistrikan pada muatan listrik yang berada dalam keadaan diam (statis).",
+      "created_at": "2026-07-11T08:59:05.072Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "material_id": 3,
+      "front": "Apa yang dijelaskan oleh Hukum Coulomb?",
+      "back": "Gaya interaksi (tarik-menarik atau tolak-menolak) antara dua muatan listrik.",
+      "created_at": "2026-07-11T08:59:05.073Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "material_id": 3,
+      "front": "Bagaimana rumus dasar Hukum Coulomb?",
+      "back": "F = k · (q₁ · q₂) / r²",
+      "created_at": "2026-07-11T08:59:05.073Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "material_id": 3,
+      "front": "Apa definisi Kuat Medan Listrik (E)?",
+      "back": "Besar gaya Coulomb per satuan muatan uji.",
+      "created_at": "2026-07-11T08:59:05.073Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "material_id": 3,
+      "front": "Bagaimana arah medan listrik disepakati dari muatan sumber positif (+) dan negatif (-)?",
+      "back": "Keluar menjauhi muatan positif (+) dan masuk menuju muatan negatif (-).",
+      "created_at": "2026-07-11T08:59:05.073Z"
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "material_id": 3,
+      "front": "Apa definisi Energi Potensial Listrik (Ep)?",
+      "back": "Usaha yang diperlukan untuk memindahkan muatan uji dari tak terhingga ke posisi tertentu di sekitar muatan sumber.",
+      "created_at": "2026-07-11T08:59:05.073Z"
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "material_id": 3,
+      "front": "Apa fungsi utama Kapasitor?",
+      "back": "Menyimpan energi dan muatan listrik dalam bentuk medan listrik.",
+      "created_at": "2026-07-11T08:59:05.073Z"
+    },
+    {
+      "id": 8,
+      "user_id": 1,
+      "material_id": 3,
+      "front": "Apa definisi Kuat Arus Listrik (I)?",
+      "back": "Jumlah muatan listrik yang mengalir menembus penampang konduktor tiap satuan waktu.",
+      "created_at": "2026-07-11T08:59:05.073Z"
+    },
+    {
+      "id": 9,
+      "user_id": 1,
+      "material_id": 3,
+      "front": "Bagaimana pernyataan Hukum Ohm secara singkat?",
+      "back": "Kuat arus sebanding dengan beda potensial dan berbanding terbalik dengan hambatan (V = I · R).",
+      "created_at": "2026-07-11T08:59:05.073Z"
+    },
+    {
+      "id": 10,
+      "user_id": 1,
+      "material_id": 3,
+      "front": "Apa isi Hukum I Kirchhoff (Hukum Arus)?",
+      "back": "Jumlah kuat arus yang masuk ke suatu titik percabangan sama dengan jumlah arus yang keluar.",
+      "created_at": "2026-07-11T08:59:05.073Z"
+    }
+  ],
+  "generated_quizzes": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "material_id": 2,
+      "question": "Seorang fisikawan melakukan percobaan dengan dua muatan listrik yang terpisah sejauh r di udara dan menghasilkan gaya Coulomb sebesar F. Jika percobaan diulang dengan jarak yang sama namun di dalam medium air yang memiliki permitivitas relatif (ε_r) lebih besar dari 1, bagaimana perubahan gaya Coulomb yang terjadi?",
+      "options": "[\"A. Gaya Coulomb akan menjadi lebih besar dari F.\",\"B. Gaya Coulomb akan menjadi lebih kecil dari F.\",\"C. Gaya Coulomb akan tetap sama dengan F.\",\"D. Gaya Coulomb akan menjadi nol.\"]",
+      "correct_answer": "B",
+      "created_at": "2026-07-11T08:56:41.514Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "material_id": 2,
+      "question": "Titik P terletak di tengah-tengah antara dua muatan listrik identik positif q₁ dan q₂ yang terpisah pada suatu jarak. Apa yang dapat disimpulkan tentang kuat medan listrik total di titik P?",
+      "options": "[\"A. Kuat medan listrik total akan nol karena arah medan dari q₁ dan q₂ saling berlawanan dan besarnya sama.\",\"B. Kuat medan listrik total akan dua kali lipat dari medan yang dihasilkan oleh salah satu muatan.\",\"C. Kuat medan listrik total akan sejajar dengan garis hubung kedua muatan dan tidak nol.\",\"D. Kuat medan listrik total akan keluar dari kedua muatan, sehingga arah resultannya tidak dapat ditentukan.\"]",
+      "correct_answer": "A",
+      "created_at": "2026-07-11T08:56:41.514Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "material_id": 2,
+      "question": "Dalam perhitungan energi potensial listrik (E_p) dan potensial listrik (V), materi menyatakan bahwa tanda positif atau negatif muatan wajib dimasukkan ke dalam rumus. Mengapa hal ini penting, berbeda dengan perhitungan gaya Coulomb (F) dan kuat medan listrik (E)?",
+      "options": "[\"A. Karena E_p dan V adalah besaran vektor, yang memerlukan arah, sedangkan F dan E adalah besaran skalar.\",\"B. Karena E_p dan V adalah besaran skalar, sehingga tanda muatan digunakan untuk merepresentasikan karakteristik energi/potensial secara lengkap.\",\"C. Karena E_p dan V berkaitan dengan usaha, yang selalu memiliki nilai positif, sehingga tanda muatan berfungsi sebagai pengali.\",\"D. Karena tanda muatan hanya memengaruhi arah gaya atau medan, tidak memengaruhi besarnya energi atau potensial.\"]",
+      "correct_answer": "B",
+      "created_at": "2026-07-11T08:56:41.514Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "material_id": 2,
+      "question": "Sebuah kapasitor keping sejajar terhubung pada sebuah sumber tegangan konstan. Jika di antara keping sejajar tersebut disisipkan bahan dielektrik dengan permitivitas relatif (ε_r) lebih besar dari 1, bagaimana perubahan yang terjadi pada kapasitas kapasitor (C) dan energi yang tersimpan di dalamnya (W)?",
+      "options": "[\"A. C meningkat, W menurun.\",\"B. C menurun, W meningkat.\",\"C. C meningkat, W juga meningkat.\",\"D. C menurun, W juga menurun.\"]",
+      "correct_answer": "C",
+      "created_at": "2026-07-11T08:56:41.514Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "material_id": 2,
+      "question": "Sebuah kawat penghantar silinder memiliki hambatan R. Jika kawat tersebut ditarik secara homogen hingga panjangnya menjadi dua kali semula (2L) tanpa mengubah volume total material kawat, bagaimana besar hambatan listrik kawat yang baru?",
+      "options": "[\"A. 2R\",\"B. 1/2 R\",\"C. 4R\",\"D. 1/4 R\"]",
+      "correct_answer": "C",
+      "created_at": "2026-07-11T08:56:41.514Z"
+    },
+    {
+      "id": 11,
+      "user_id": 1,
+      "material_id": 3,
+      "question": "Dua muatan listrik dipisahkan oleh jarak tertentu dalam ruang hampa. Jika kedua muatan tersebut dipindahkan ke dalam sebuah medium dielektrik (selain udara atau ruang hampa) dengan jarak pisah yang sama, bagaimana perubahan gaya Coulomb yang dialami oleh kedua muatan tersebut?",
+      "options": "[\"A. Gaya Coulomb akan meningkat karena permitivitas relatif medium.\",\"B. Gaya Coulomb akan berkurang karena permitivitas relatif medium.\",\"C. Gaya Coulomb tidak berubah karena besar muatan dan jarak tidak berubah.\",\"D. Gaya Coulomb akan menjadi nol karena medium menghalangi interaksi.\"]",
+      "correct_answer": "B",
+      "created_at": "2026-07-12T03:49:16.753Z"
+    },
+    {
+      "id": 12,
+      "user_id": 1,
+      "material_id": 3,
+      "question": "Untuk menentukan arah total kuat medan listrik pada suatu titik yang dihasilkan oleh beberapa muatan sumber, prinsip apa yang paling tepat digunakan?",
+      "options": "[\"A. Penjumlahan aljabar sederhana dari semua besar medan listrik individu.\",\"B. Mengikuti arah medan listrik yang dihasilkan oleh muatan sumber dengan nilai terbesar.\",\"C. Penjumlahan vektor dari semua medan listrik individu yang bekerja pada titik tersebut.\",\"D. Mengikuti arah perpindahan muatan uji jika diletakkan di titik tersebut.\"]",
+      "correct_answer": "C",
+      "created_at": "2026-07-12T03:49:16.753Z"
+    },
+    {
+      "id": 13,
+      "user_id": 1,
+      "material_id": 3,
+      "question": "Dalam perhitungan energi potensial listrik (Eₚ) dan potensial listrik (V), tanda positif atau negatif dari muatan sumber dan muatan uji harus disertakan dalam rumus. Mengapa hal ini penting, berbeda dengan perhitungan gaya Coulomb (F) atau kuat medan listrik (E)?",
+      "options": "[\"A. Karena Eₚ dan V adalah besaran vektor, sedangkan F dan E adalah besaran skalar.\",\"B. Karena F dan E hanya bergantung pada besar muatan, sedangkan Eₚ dan V bergantung pada jenis muatan.\",\"C. Karena Eₚ dan V adalah besaran skalar, sehingga tanda muatan wajib dimasukkan untuk menentukan nilai total.\",\"D. Karena tanda muatan mempengaruhi arah perpindahan energi, sedangkan pada gaya hanya mempengaruhi arah gaya.\"]",
+      "correct_answer": "C",
+      "created_at": "2026-07-12T03:49:16.753Z"
+    },
+    {
+      "id": 14,
+      "user_id": 1,
+      "material_id": 3,
+      "question": "Seorang teknisi ingin meningkatkan kapasitas penyimpanan muatan pada sebuah kapasitor keping sejajar. Metode mana yang paling efektif untuk mencapai tujuan tersebut tanpa mengubah dimensi fisik keping (luas A dan jarak d)?",
+      "options": "[\"A. Meningkatkan beda potensial (V) yang diterapkan pada kapasitor.\",\"B. Mengurangi luas penampang keping (A).\",\"C. Mengganti bahan dielektrik antara keping dengan bahan yang memiliki permitivitas relatif (εᵣ) lebih besar.\",\"D. Meningkatkan jarak antar keping (d).\"]",
+      "correct_answer": "C",
+      "created_at": "2026-07-12T03:49:16.753Z"
+    },
+    {
+      "id": 15,
+      "user_id": 1,
+      "material_id": 3,
+      "question": "Sebuah kawat penghantar memiliki hambatan listrik R. Jika kawat tersebut ditarik secara homogen sehingga panjangnya menjadi dua kali semula (2L), sementara volume total material kawat tetap terjaga, bagaimana perubahan hambatan listrik kawat yang baru dibandingkan dengan hambatan awalnya?",
+      "options": "[\"A. Hambatan kawat menjadi dua kali semula.\",\"B. Hambatan kawat menjadi empat kali semula.\",\"C. Hambatan kawat menjadi setengah kali semula.\",\"D. Hambatan kawat tidak berubah karena volume tetap terjaga.\"]",
+      "correct_answer": "B",
+      "created_at": "2026-07-12T03:49:16.753Z"
+    },
+    {
+      "id": 16,
+      "user_id": 1,
+      "material_id": 4,
+      "question": "Berdasarkan materi, apa yang menjadi penyebab utama terjadinya aliran arus listrik pada kawat konduktor yang dihubungkan dengan baterai?",
+      "options": "[\"A. Kehadiran muatan dalam medan magnet di sekitar kawat.\",\"B. Adanya gaya tarik antaratom dalam kawat.\",\"C. Beda potensial listrik pada ujung-ujung baterai.\",\"D. Suhu tinggi pada kawat konduktor yang menyebabkan elektron bergerak acak.\"]",
+      "correct_answer": "C",
+      "created_at": "2026-07-12T03:53:52.139Z"
+    },
+    {
+      "id": 17,
+      "user_id": 1,
+      "material_id": 4,
+      "question": "Dalam rangkaian tertutup yang dihubungkan dengan baterai, bagaimana hubungan antara arah aliran elektron bebas dengan arah arus listrik konvensional?",
+      "options": "[\"A. Keduanya mengalir dari kutub positif ke negatif baterai.\",\"B. Keduanya mengalir dari kutub negatif ke kutub positif baterai.\",\"C. Aliran elektron berlawanan arah dengan arah arus listrik konvensional.\",\"D. Arah aliran elektron tidak memiliki hubungan dengan arah arus listrik konvensional.\"]",
+      "correct_answer": "C",
+      "created_at": "2026-07-12T03:53:52.139Z"
+    },
+    {
+      "id": 18,
+      "user_id": 1,
+      "material_id": 4,
+      "question": "Sebuah kawat konduktor dikatakan dialiri arus listrik (I). Berdasarkan definisi yang diberikan, kondisi apakah yang paling tepat menggambarkan fenomena ini?",
+      "options": "[\"A. Elektron-elektron diam pada posisinya tetapi memiliki medan listrik di sekitarnya.\",\"B. Elektron-elektron bergerak secara acak dalam kawat tanpa arah yang jelas.\",\"C. Sejumlah muatan (elektron bebas) bergerak secara teratur melewati penampang kawat yang tegak lurus terhadap arah geraknya setiap satuan waktu.\",\"D. Adanya gaya gravitasi yang menarik muatan-muatan menuju salah satu ujung kawat.\"]",
+      "correct_answer": "C",
+      "created_at": "2026-07-12T03:53:52.139Z"
+    },
+    {
+      "id": 19,
+      "user_id": 1,
+      "material_id": 4,
+      "question": "Jika dalam sebuah kawat konduktor, 30 Coulomb muatan melewati penampang kawat dalam waktu 10 detik, berapakah besar arus listrik yang mengalir dan apa satuan yang tepat untuk besaran tersebut?",
+      "options": "[\"A. 3 Volt, karena V = Q/t.\",\"B. 3 Ampere, karena I = Q/t.\",\"C. 300 Joule, karena energi = Q*t.\",\"D. 0.33 Ohm, karena R = t/Q.\"]",
+      "correct_answer": "B",
+      "created_at": "2026-07-12T03:53:52.139Z"
+    },
+    {
+      "id": 20,
+      "user_id": 1,
+      "material_id": 4,
+      "question": "Pernyataan dalam materi bahwa 'tidak semua elektron yang bergerak menghasilkan arus listrik' menyiratkan makna penting mengenai syarat terjadinya arus listrik. Apa implikasi dari pernyataan tersebut?",
+      "options": "[\"A. Arus listrik hanya dihasilkan oleh pergerakan elektron pada bahan isolator.\",\"B. Hanya elektron yang memiliki arah pergerakan bersih dan melewati penampang tertentu secara teratur yang dihitung sebagai arus listrik.\",\"C. Arus listrik hanya muncul jika elektron bergerak sangat lambat dalam konduktor.\",\"D. Pergerakan elektron harus terjadi secara spontan tanpa adanya beda potensial.\"]",
+      "correct_answer": "B",
+      "created_at": "2026-07-12T03:53:52.139Z"
+    }
+  ],
+  "generated_summaries": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "material_id": 4,
+      "content": "Berikut adalah ringkasan komprehensif dan terstruktur dari materi tentang Arus Listrik:\n\n---\n\n# Ringkasan: Arus Listrik\n\nMateri ini menjelaskan tentang apa itu arus listrik, bagaimana ia terbentuk, arah alirannya, serta bagaimana cara menghitung besarannya.\n\n## 1. Pengertian Arus Listrik\n\n*   **Arus listrik** adalah aliran muatan listrik yang terjadi ketika muatan tersebut bergerak.\n*   **Penyebab Terjadinya Arus Listrik:**\n    *   Jika sebuah muatan berada dalam **medan listrik**, muatan tersebut akan mengalami gaya dan cenderung bergerak.\n    *   **Medan listrik** dapat dihasilkan oleh **beda potensial listrik**, contohnya seperti yang ada pada baterai.\n    *   Beda potensial listrik pada ujung-ujung baterai menyebabkan **elektron bebas** dalam kawat konduktor (penghantar) bergerak melewati penampang kawat.\n    *   Aliran muatan inilah yang kita kenal sebagai **arus listrik**.\n\n## 2. Arah Arus Listrik (Arus Konvensional)\n\n*   **Pembawa Muatan:** Muatan listrik yang sebenarnya bergerak dalam kawat konduktor adalah **elektron**.\n*   **Arah Aliran Elektron:** Elektron bergerak dari **kutub negatif** baterai menuju **kutub positif** baterai dalam suatu rangkaian tertutup.\n*   **Arah Arus Konvensional:** Meskipun elektron bergerak dari negatif ke positif, **arah arus listrik secara konvensional disepakati berlawanan dengan arah aliran elektron.** Artinya, arus listrik konvensional mengalir dari **kutub positif** baterai menuju **kutub negatif** baterai.\n*   **Penting:** Tidak semua elektron yang bergerak akan menghasilkan arus listrik. Terjadinya arus listrik memerlukan syarat tertentu (misalnya, dalam rangkaian tertutup).\n\n## 3. Definisi Matematis dan Satuan Arus Listrik\n\nArus listrik dapat diukur dan dihitung menggunakan rumus matematis.\n\n*   **Definisi Matematis:** Arus listrik ($I$) didefinisikan sebagai **jumlah muatan ($Q$)** yang melewati penampang kawat per **satuan waktu ($t$)**.\n*   **Rumus Utama Arus Listrik:**\n    $I = \\frac{Q}{t}$\n    *   Di mana:\n        *   $I$ = Arus listrik\n        *   $Q$ = Jumlah muatan listrik (dalam Coulomb)\n        *   $t$ = Waktu (dalam sekon)\n\n*   **Satuan Arus Listrik:**\n    *   Berdasarkan rumus di atas, satuan arus listrik adalah **Coulomb per sekon (C/s)**.\n    *   **Satuan Standar Internasional (SI) untuk arus listrik adalah Ampere (A).**\n    *   **1 Ampere setara dengan 1 Coulomb per sekon.**\n    *   Nama \"Ampere\" diambil dari nama matematikawan dan fisikawan Prancis, André-Marie Ampère, yang merupakan pelopor dalam bidang elektrodinamika.\n\n*   **Hubungan dengan Muatan Elementer:**\n    *   Jumlah muatan ($Q$) adalah kelipatan bilangan bulat dari **muatan elementer ($e$)**.\n    *   Rumus: $Q = n \\times e$\n        *   Di mana:\n            *   $n$ = Jumlah muatan (berupa bilangan bulat)\n            *   $e$ = Muatan elementer, yaitu muatan satu elektron atau proton ($1.6 \\times 10^{-19}$ Coulomb).\n    *   Maka, rumus arus listrik dapat juga ditulis sebagai:\n        $I = \\frac{n \\times e}{t}$\n\n---",
+      "created_at": "2026-07-11T09:07:30.708Z"
+    }
+  ],
+  "study_activities": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 3,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T13:47:18.459Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 3,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T13:47:18.481Z"
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 3,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T13:47:34.534Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 3,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T13:47:34.545Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 3,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T13:50:11.362Z"
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "activity_type": "flashcard",
+      "material_id": 2,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T13:50:24.707Z"
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 2,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T13:51:44.204Z"
+    },
+    {
+      "id": 8,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 2,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T13:51:44.225Z"
+    },
+    {
+      "id": 9,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 2,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T13:58:11.212Z"
+    },
+    {
+      "id": 10,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 2,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T13:58:11.277Z"
+    },
+    {
+      "id": 11,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 2,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T14:02:35.067Z"
+    },
+    {
+      "id": 12,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 2,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T14:02:35.124Z"
+    },
+    {
+      "id": 13,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 2,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T14:03:17.545Z"
+    },
+    {
+      "id": 14,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 2,
+      "activity_date": "2026-07-09",
+      "created_at": "2026-07-09T14:03:17.562Z"
+    },
+    {
+      "id": 15,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 3,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T08:50:17.064Z"
+    },
+    {
+      "id": 16,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 3,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T08:50:17.103Z"
+    },
+    {
+      "id": 17,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 3,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T08:50:50.236Z"
+    },
+    {
+      "id": 18,
+      "user_id": 1,
+      "activity_type": "chat",
+      "material_id": 3,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T08:50:50.255Z"
+    },
+    {
+      "id": 19,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 3,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T08:51:02.003Z"
+    },
+    {
+      "id": 20,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 1,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T08:51:07.992Z"
+    },
+    {
+      "id": 21,
+      "user_id": 1,
+      "activity_type": "flashcard",
+      "material_id": 2,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T08:51:54.859Z"
+    },
+    {
+      "id": 22,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 2,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T08:56:41.521Z"
+    },
+    {
+      "id": 23,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 2,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T08:56:41.561Z"
+    },
+    {
+      "id": 24,
+      "user_id": 1,
+      "activity_type": "flashcard",
+      "material_id": 3,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T08:59:05.076Z"
+    },
+    {
+      "id": 25,
+      "user_id": 1,
+      "activity_type": "flashcard",
+      "material_id": 3,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T08:59:05.144Z"
+    },
+    {
+      "id": 26,
+      "user_id": 1,
+      "activity_type": "summary",
+      "material_id": 4,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T09:01:52.412Z"
+    },
+    {
+      "id": 27,
+      "user_id": 1,
+      "activity_type": "summary",
+      "material_id": 4,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T09:01:52.467Z"
+    },
+    {
+      "id": 28,
+      "user_id": 1,
+      "activity_type": "summary",
+      "material_id": 4,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T09:07:30.712Z"
+    },
+    {
+      "id": 29,
+      "user_id": 1,
+      "activity_type": "summary",
+      "material_id": 4,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T09:07:30.734Z"
+    },
+    {
+      "id": 30,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 4,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T09:20:35.985Z"
+    },
+    {
+      "id": 31,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 4,
+      "activity_date": "2026-07-11",
+      "created_at": "2026-07-11T09:20:36.012Z"
+    },
+    {
+      "id": 32,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 3,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T03:49:16.761Z"
+    },
+    {
+      "id": 33,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 3,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T03:49:16.793Z"
+    },
+    {
+      "id": 34,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 4,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T03:53:52.142Z"
+    },
+    {
+      "id": 35,
+      "user_id": 1,
+      "activity_type": "quiz",
+      "material_id": 4,
+      "activity_date": "2026-07-12",
+      "created_at": "2026-07-12T03:53:52.193Z"
+    }
+  ]
+}

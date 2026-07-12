@@ -1,0 +1,36 @@
+{
+  "name": "eduagent-backend",
+  "version": "1.0.0",
+  "description": "EduAgent RAG Tutor Backend - Node.js + Express",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@langchain/community": "^1.1.29",
+    "@langchain/core": "^1.2.2",
+    "@langchain/google-genai": "^2.1.31",
+    "@langchain/textsplitters": "^1.0.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.0.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.0",
+    "langchain": "^1.5.3",
+    "multer": "^1.4.5-lts.1",
+    "officeparser": "^6.1.1",
+    "pdf-parse": "^1.1.1",
+    "tesseract.js": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "overrides": {
+    "uuid": "^11.1.1",
+    "langsmith": "^0.6.0"
+  }
+}

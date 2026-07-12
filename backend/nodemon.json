@@ -1,0 +1,8 @@
+{
+  "ignore": [
+    "data/*",
+    "tests/*",
+    "*.test.js",
+    "node_modules/*"
+  ]
+}
